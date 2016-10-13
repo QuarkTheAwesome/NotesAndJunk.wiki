@@ -3,3 +3,13 @@ We all love our opinions. They show how unique we are in a sea of people with ex
 |ID#|Opinion|Notable Examples|
 |---|---|---|
 |2|Help me IOSKaku, you're our only hope!||
+
+Usage rules:
+* Always present someone with the ID of their opinion so they can use that instead in future. If it's not in the table, refer to the Contribution rules below.
+* When presenting an ID, link to this page or a derivative (if they exist) so the person can partake in the wonder of needlessly numbering things. (and for context)
+
+Contribution rules:
+* Add any opinions you come across! Just be sure not to break the Markdown table, that can get messy.
+* Contributions can have any unique ID number that isn't already taken and isn't more than 3 digits long. Try and save #1 for something really special though :3
+* Make sure to keep the table in numerical order, lowest ID# first.
+* Use common sense.
