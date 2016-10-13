@@ -11,6 +11,7 @@ Usage rules:
 Contribution rules:
 * Add any opinions you come across! Just be sure not to break the Markdown table, that can get messy.
 * Contributions can have any unique ID number that isn't already taken and isn't more than 3 digits long. Try and save #1 for something really special though :3
+* Only add, do not delete or modify. That's my job.
 * Make sure to keep the table in numerical order, lowest ID# first.
 * Notable Examples should be short links. They must also be notable.
 * Use common sense.
