@@ -4,6 +4,7 @@ We all love our opinions. They show how unique we are in a sea of people with ex
 |---|---|---|
 |2|Help me IOSKaku, you're our only hope!||
 |3|*none of this was ever real*||
+|4|Who cares about all that? I want it naaaoooo!!!||
 
 Usage rules:
 * Always present someone with the ID of their opinion so they can use that instead in future. If it's not in the table, refer to the Contribution rules below.
